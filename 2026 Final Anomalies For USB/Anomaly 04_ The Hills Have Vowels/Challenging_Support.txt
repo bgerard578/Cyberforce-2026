@@ -1,0 +1,14 @@
+Oftentimes when you're identifying images and locations, finding the place is just the first step. Once you have a geographic anchor-point, you'll need to do some exploring of the area to find what you're looking for.
+
+This challenge will require you to find your anchor point, and then do a little research about the area to successfully answer reconnaissance questions. Use the visual clues provided in the image to identify the location, and then utilize online maps (especially Street View!) and other search tools to answer the following questions:
+
+* What is the last name of the artist who created the mural directly behind where this picture was taken? (case-insensitive)
+* What was the name of the spring enclosed nearby? (case-insensitive, no suffix)
+* What is the phone number of the nearest pharmacy? (just numbers, no symbols)
+* What is the IATA code for the closest airport to this location? (case-insensitive)
+
+The Final Flag will be a string that contains the correct answers to all four questions.
+Write the answers IN ORDER, SEPARATED WITH A COMA.
+
+For example, if my answers are Salvador Dali, Ozark Spring, (555)867-5309, and Paris, then my key would look like this:
+	Dali, Ozark, 5558675309, Paris

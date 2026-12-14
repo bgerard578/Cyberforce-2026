@@ -1,0 +1,5 @@
+Visual search engines are great for identifying structures and landscapes, but when photos are cropped down or zoomed in, things get considerably more tricky. Investigators often have to rely on context data to identify a location, and work backward to line that location up to a map.
+
+Use the information available in this photo to figure out the geographic location of this door. Once you do that, identify the name of the street that ends in a "T" shape right in front of where this location is (or was?).
+
+The final key to this challenge is the name of the street. Just provide the primary name, don't worry about the thoroughfare designator. For example, if you think the name of the street is "Ellis Ave," your key would just be "Ellis."

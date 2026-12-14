@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	query	qtype_name	rcode_name	answers
+#types	time	string	addr	port	addr	port	enum	count	string	string	string	vector[string]
+1787987753.024923000	C63547fc73cb0a87	10.10.10.64	48553	10.10.10.2	53	udp	0x07e7	evidence.archive.test	A	NOERROR	-
+1787987753.025623000	C28287d340379c9f	10.10.10.2	53	10.10.10.64	48553	udp	0x07e7	evidence.archive.test	A	NOERROR	203.0.113.10
+#close	-

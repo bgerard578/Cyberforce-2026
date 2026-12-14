@@ -1,0 +1,20 @@
+Okay hotshot, you're pretty good at finding WHERE a picture is, but when's the last time you tried to find out WHEN a picture is?!
+
+This challenge consists of three pictures. Figuring out where each picture was taken is pretty trivial. But each image was taken at a specific time. It's your job to figure out when that captured moment most likely occured.
+
+1. Tempus:
+This photo was taken between 2020-2026. Based on the visual clues captured in the image (and the information that can be ascertained from the image), in what year(202X) and season (Spring, Summer, Fall, Winter) was this photo most likely taken?
+
+2. Tsuki:
+Based on the visual clues captured in the image, in which month was this photo most likely taken?
+
+3. Year:
+This photo was taken between 2016-2026. Based on the visual clues captured in the image (and the information that can be ascertained from the image), in what year was this photo most likely taken?
+
+The answers to all three questions will be combined, IN ORDER, to create the final key!
+
+Answers should be combined like this to make the final key: <season and year>, <month>, <year> 
+For example, if my answers are Spring 2012, April, and 1977, my final key would be:
+	Spring 2012, April, 1977
+
+Word of warning: You only get three attempts to solve this one, so MAKE SURE your answers make sense. "Google told me so" isn't gonna cut it.
