@@ -1,0 +1,59 @@
+Cortana 404
+Cortana
+Cortana
+Desktop App Web Viewer
+Desktop App Web Viewer
+DFS Management (DCOM-In)
+DFS Management (SMB-In)
+DFS Management (TCP-In)
+DFS Management (WMI-In)
+DFS Replication (RPC-EPMAP)
+DFS Replication (RPC-In)
+Windows Security
+Windows Security
+Windows Management Instrumentation (Async-In)
+Windows Management Instrumentation (WMI-In)
+Windows Management Instrumentation (DCOM-In)
+File Server Remote Management (WMI-In)
+File Server Remote Management (SMB-In)
+File Server Remote Management (DCOM-In)
+File Replication (RPC-EPMAP)
+File Replication (RPC)
+File and Printer Sharing (Spooler Service-RPC-EPMAP)
+File and Printer Sharing (Spooler Service - RPC)
+File and Printer Sharing (SMB-In)
+File and Printer Sharing (NB-Session-In)
+File and Printer Sharing (NB-Name-In)
+File and Printer Sharing (NB-Datagram-In)
+File and Printer Sharing (LLMNR-UDP-In)
+Certification Authority Enrollment and Management Protocol (CERTSVC-DCOM-IN)
+Certification Authority Enrollment and Management Protocol (CERTSVC-RPC-EPMAP-IN)
+Certification Authority Enrollment and Management Protocol (CERTSVC-RPC-NP-IN)
+Certification Authority Enrollment and Management Protocol (CERTSVC-RPC-TCP-IN)
+AD Web Services (TCP-In)
+Kerberos Key Distribution Center (TCP-In)
+Kerberos Key Distribution Center (UDP-In)
+Work or school account
+Work or school account
+Work or school account
+Your account
+Your account
+Your account
+Firefox (C:\Program Files\Mozilla Firefox)
+Firefox (C:\Program Files\Mozilla Firefox)
+Services Firewall
+Sync Breeze
+Website Firewall
+Active Directory Domain Controller - Echo Request (ICMPv4-In)
+Active Directory Domain Controller - Echo Request (ICMPv6-In)
+Active Directory Domain Controller - LDAP for Global Catalog(TCP-In)
+Active Directory Domain Controller - SAM/LSA (NP-UDP-In)
+Active Directory Domain Controller - SAM/LSA (NP-TCP-In)
+Active Directory Domain Controller - NetBIOS name resolution (UDP-In)
+Kerberos Key Distribution Center - PCR (UDP-In)
+Kerberos Key Distribution Center - PCR (TCP-In)
+File and Printer Sharing (Echo Request - ICMPv4-In)
+File and Printer Sharing (Echo Request - ICMPv6-In)
+Active Directory Domain Controller - W32Time (NTP-UDP-In)
+
+
